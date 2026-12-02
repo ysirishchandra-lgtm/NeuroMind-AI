@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+-r requirements-api.txt
+
+# EEG Signal Processing & Data Handling
+numpy==1.26.4
+scipy==1.14.1
+pandas==2.2.3
+mne==1.8.0
+
+# Machine Learning & Deep Learning (CPU PyTorch)
+scikit-learn==1.5.2
+sktime==0.34.1
+numba==0.60.0
+torch==2.5.1+cpu
+joblib==1.4.2
